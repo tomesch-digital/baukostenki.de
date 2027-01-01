@@ -80,6 +80,7 @@
   <div class="logo">🏗️ BaukostenKI.de</div>
   <button class="domain-btn" onclick="openModal('domainModal')">Projekt / Domain anfragen</button>
 </header>
+  <div id="td-banner"></div>
 <main>
   <section class="hero">
     <h1>Baukosten- & Sanierungsrechner (Neubau, Umbau & Energetisch)</h1>
@@ -165,7 +166,8 @@
             <h4>Baufinanzierungs-Vergleich (400+ Banken)*</h4>
             <p>Aktuelle Top-Zinsen für Neubau & Sanierung vergleichen, KfW-Förderung einbinden und Finanzierungszertifikat sichern.</p>
           </div>
-         <a href="javascript:void(0)" onclick="alert('Der direkte Online-Vergleich wird aktuell aktualisiert und steht in Kürze wieder zur Verfügung.')" class="partner-cta">Zinsen kostenlos vergleichen →</a>
+          <a class="partner-cta" data-partner="interhyp">Zinsen kostenlos vergleichen →</a> 
+         
 
         </div>
 
@@ -174,7 +176,7 @@
             <h4>Regionale Fachbetriebe & Angebote vergleichen*</h4>
             <p>Kostenlose Vergleichsangebote von geprüften Bau- und Sanierungsfirmen aus Ihrer Region einholen.</p>
           </div>
-        <a href="javascript:void(0)" onclick="alert('Der direkte Online-Vergleich wird aktuell aktualisiert und steht in Kürze wieder zur Verfügung.')"<a href="javascript:void(0)" onclick="alert('Der direkte Online-Vergleich wird aktuell aktualisiert und steht in Kürze wieder zur Verfügung.')" class="partner-cta">Angebote anfordern →</a>
+        <a class="partner-cta" data-partner="myhammer">Angebote anfordern →</a>
 
 
         </div>
@@ -190,33 +192,8 @@
   </section>
 </main>
 
-<footer>
-  <div class="footer-links">
-    <button onclick="openModal('impressumModal')">Impressum</button>
-    <button onclick="openModal('datenschutzModal')">Datenschutzerklärung</button>
-  </div>
-  <p>Rechtlicher Hinweis: BaukostenKI.de ist ein unverbindliches Informations- und Orientierungswerkzeug und ersetzt keine Architekten-, Sachverständigen- oder Finanzierungsberatung.</p>
-</footer>
-
-<div class="modal-backdrop" id="impressumModal" onclick="closeBackdrop(event, 'impressumModal')">
-  <div class="modal">
-    <button class="modal-close" onclick="closeModal('impressumModal')">×</button>
-    <h2>Impressum (§ 5 DDG)</h2>
-    <p><strong>Tomesch Digital</strong><br />Inhaber: Günter Tomesch<br />Alte Bahnhofstraße 57<br />64380 Roßdorf, Deutschland</p>
-    <p><strong>Kontakt:</strong><br />E-Mail: info@tomesch-digital.de</p>
-    <p><strong>USt-IdNr. gemäß § 27 a UStG:</strong> DE479494736</p>
-  </div>
-</div>
-
-<div class="modal-backdrop" id="datenschutzModal" onclick="closeBackdrop(event, 'datenschutzModal')">
-  <div class="modal">
-    <button class="modal-close" onclick="closeModal('datenschutzModal')">×</button>
-    <h2>Datenschutzerklärung</h2>
-    <p><strong>1. Lokale Berechnung:</strong> Ihre Eingaben bleiben vollständig in Ihrem Browser und werden nicht an einen Server gesendet.</p>
-    <p><strong>2. Verantwortlicher & Hosting:</strong> Verantwortlich im Sinne der DSGVO ist Günter Tomesch (Kontaktdaten im Impressum). Diese Seite wird über GitHub Pages gehostet; technisch bedingte Zugriffsdaten dienen der Betriebssicherheit (Art. 6 Abs. 1 lit. f DSGVO). Es werden keine Tracking-Cookies gesetzt.</p>
-    <p><strong>3. Partnerlinks:</strong> Erst beim Anklicken eines mit * markierten Links werden Sie über ein Affiliate-Netzwerk (z. B. Awin) zum jeweiligen Anbieter weitergeleitet.</p>
-  </div>
-</div>
+<div id="td-legal"></div>
+ <script>var s=document.createElement("script");s.src=["https:/","tomesch-digital.de","shared.js"].join("/");document.body.appendChild(s);</script>
 
 <div class="modal-backdrop" id="domainModal" onclick="closeBackdrop(event, 'domainModal')">
   <div class="modal">
